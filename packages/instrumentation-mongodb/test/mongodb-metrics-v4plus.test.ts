@@ -69,7 +69,7 @@ describe('MongoDBInstrumentation-Metrics-v4+', () => {
     done();
   });
 
-  it('Should add connection usage metrics', async () => {
+  it('Should add connection count metrics', async () => {
     const insertData = [{ a: 1 }, { a: 2 }, { a: 3 }];
     await collection.insertMany(insertData);
     await collection.deleteMany({});
@@ -94,28 +94,34 @@ describe('MongoDBInstrumentation-Metrics-v4+', () => {
     assert.strictEqual(metrics[0].descriptor.unit, '{connection}');
     assert.strictEqual(
       metrics[0].descriptor.name,
-      'db.client.connections.usage'
+      'db.client.connection.count'
     );
 
     // Checking dataPoints
     const dataPoints = metrics[0].dataPoints;
     assert.strictEqual(dataPoints.length, 2);
     assert.strictEqual(dataPoints[0].value, 0);
-    assert.strictEqual(dataPoints[0].attributes['state'], 'used');
     assert.strictEqual(
-      dataPoints[0].attributes['pool.name'],
+      dataPoints[0].attributes['db.client.connection.state'],
+      'used'
+    );
+    assert.strictEqual(
+      dataPoints[0].attributes['db.client.connection.pool.name'],
       `mongodb://${HOST}:${PORT}/${DB_NAME}`
     );
 
     assert.strictEqual(dataPoints[1].value, 1);
-    assert.strictEqual(dataPoints[1].attributes['state'], 'idle');
     assert.strictEqual(
-      dataPoints[1].attributes['pool.name'],
+      dataPoints[1].attributes['db.client.connection.state'],
+      'idle'
+    );
+    assert.strictEqual(
+      dataPoints[1].attributes['db.client.connection.pool.name'],
       `mongodb://${HOST}:${PORT}/${DB_NAME}`
     );
   });
 
-  it('Should add disconnection usage metrics', async () => {
+  it('Should add disconnection count metrics', async () => {
     await client.close();
 
     const result = await reader.collect();
@@ -139,15 +145,21 @@ describe('MongoDBInstrumentation-Metrics-v4+', () => {
     const dataPoints = metrics[0].dataPoints;
     assert.strictEqual(dataPoints.length, 2);
     assert.strictEqual(dataPoints[0].value, 0);
-    assert.strictEqual(dataPoints[0].attributes['state'], 'used');
     assert.strictEqual(
-      dataPoints[0].attributes['pool.name'],
+      dataPoints[0].attributes['db.client.connection.state'],
+      'used'
+    );
+    assert.strictEqual(
+      dataPoints[0].attributes['db.client.connection.pool.name'],
       `mongodb://${HOST}:${PORT}/${DB_NAME}`
     );
     assert.strictEqual(dataPoints[1].value, 0);
-    assert.strictEqual(dataPoints[1].attributes['state'], 'idle');
     assert.strictEqual(
-      dataPoints[1].attributes['pool.name'],
+      dataPoints[1].attributes['db.client.connection.state'],
+      'idle'
+    );
+    assert.strictEqual(
+      dataPoints[1].attributes['db.client.connection.pool.name'],
       `mongodb://${HOST}:${PORT}/${DB_NAME}`
     );
   });
