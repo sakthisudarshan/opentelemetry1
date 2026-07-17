@@ -1,6 +1,51 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.78.1](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/auto-instrumentations-node-v0.78.0...auto-instrumentations-node-v0.78.1) (2026-07-17)
+
+
+### Bug Fixes
+
+* **auto-instrumentations-node:** avoid duplicate diag logger warning in register.js ([#3601](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3601)) ([3ae8a1b](https://github.com/open-telemetry/opentelemetry-js-contrib/commit/3ae8a1be43ba7cd0c5e2a5955bafb65e78df6312))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @opentelemetry/instrumentation-amqplib bumped from ^0.67.0 to ^0.68.0
+    * @opentelemetry/instrumentation-aws-lambda bumped from ^0.72.0 to ^0.72.1
+    * @opentelemetry/instrumentation-aws-sdk bumped from ^0.75.0 to ^0.76.0
+    * @opentelemetry/instrumentation-cassandra-driver bumped from ^0.65.0 to ^0.66.0
+    * @opentelemetry/instrumentation-connect bumped from ^0.63.0 to ^0.63.1
+    * @opentelemetry/instrumentation-dataloader bumped from ^0.37.0 to ^0.37.1
+    * @opentelemetry/instrumentation-express bumped from ^0.68.0 to ^0.68.1
+    * @opentelemetry/instrumentation-hapi bumped from ^0.66.0 to ^0.67.0
+    * @opentelemetry/instrumentation-ioredis bumped from ^0.68.0 to ^0.69.0
+    * @opentelemetry/instrumentation-kafkajs bumped from ^0.29.0 to ^0.29.1
+    * @opentelemetry/instrumentation-knex bumped from ^0.64.0 to ^0.65.0
+    * @opentelemetry/instrumentation-koa bumped from ^0.68.0 to ^0.68.1
+    * @opentelemetry/instrumentation-lru-memoizer bumped from ^0.64.0 to ^0.64.1
+    * @opentelemetry/instrumentation-memcached bumped from ^0.63.0 to ^0.64.0
+    * @opentelemetry/instrumentation-mongodb bumped from ^0.73.0 to ^0.74.0
+    * @opentelemetry/instrumentation-mongoose bumped from ^0.66.0 to ^0.67.0
+    * @opentelemetry/instrumentation-mysql bumped from ^0.66.0 to ^0.67.0
+    * @opentelemetry/instrumentation-mysql2 bumped from ^0.66.0 to ^0.67.0
+    * @opentelemetry/instrumentation-nestjs-core bumped from ^0.66.0 to ^0.67.0
+    * @opentelemetry/instrumentation-net bumped from ^0.64.0 to ^0.65.0
+    * @opentelemetry/instrumentation-openai bumped from ^0.18.0 to ^0.18.1
+    * @opentelemetry/instrumentation-oracledb bumped from ^0.45.0 to ^0.45.1
+    * @opentelemetry/instrumentation-pg bumped from ^0.72.0 to ^0.73.0
+    * @opentelemetry/instrumentation-pino bumped from ^0.66.0 to ^0.66.1
+    * @opentelemetry/instrumentation-redis bumped from ^0.68.0 to ^0.69.0
+    * @opentelemetry/instrumentation-socket.io bumped from ^0.67.0 to ^0.67.1
+    * @opentelemetry/instrumentation-tedious bumped from ^0.39.0 to ^0.40.0
+    * @opentelemetry/resource-detector-alibaba-cloud bumped from ^0.35.0 to ^0.35.1
+    * @opentelemetry/resource-detector-aws bumped from ^2.20.0 to ^2.20.1
+    * @opentelemetry/resource-detector-azure bumped from ^0.28.0 to ^0.28.1
+    * @opentelemetry/resource-detector-container bumped from ^0.8.11 to ^0.8.12
+    * @opentelemetry/resource-detector-gcp bumped from ^0.55.0 to ^0.55.1
+
 ## [0.78.0](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/auto-instrumentations-node-v0.77.0...auto-instrumentations-node-v0.78.0) (2026-07-03)
 
 

@@ -1,6 +1,20 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.45.1](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-oracledb-v0.45.0...instrumentation-oracledb-v0.45.1) (2026-07-17)
+
+
+### Bug Fixes
+
+* **instrumentation-oracledb:** Align with updated Oracle semconv db.namespace split ([#3591](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3591)) ([273c9cd](https://github.com/open-telemetry/opentelemetry-js-contrib/commit/273c9cd5857193e378aeb5027018f4fd7459551d))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @opentelemetry/contrib-test-utils bumped from ^0.67.0 to ^0.68.0
+
 ## [0.45.0](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-oracledb-v0.44.0...instrumentation-oracledb-v0.45.0) (2026-07-03)
 
 

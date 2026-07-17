@@ -1,6 +1,13 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.64.1](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-user-interaction-v0.64.0...instrumentation-user-interaction-v0.64.1) (2026-07-17)
+
+
+### Bug Fixes
+
+* **instrumentation-user-interaction:** use WeakMap for per-element listener bookkeeping ([#3576](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3576)) ([87c3da8](https://github.com/open-telemetry/opentelemetry-js-contrib/commit/87c3da816f64a42ef3bd489cdb785a955d171aa8))
+
 ## [0.64.0](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-user-interaction-v0.63.0...instrumentation-user-interaction-v0.64.0) (2026-07-03)
 
 

@@ -1,6 +1,15 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [2.20.1](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/resource-detector-aws-v2.20.0...resource-detector-aws-v2.20.1) (2026-07-17)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @opentelemetry/contrib-test-utils bumped from ^0.67.0 to ^0.68.0
+
 ## [2.20.0](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/resource-detector-aws-v2.19.0...resource-detector-aws-v2.20.0) (2026-07-03)
 
 

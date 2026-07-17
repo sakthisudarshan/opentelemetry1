@@ -1,6 +1,13 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.63.1](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-connect-v0.63.0...instrumentation-connect-v0.63.1) (2026-07-17)
+
+
+### Bug Fixes
+
+* **instrumentation-connect:** avoid unconditional close listener causing MaxListenersExceededWarning ([#3602](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3602)) ([07607d0](https://github.com/open-telemetry/opentelemetry-js-contrib/commit/07607d0adab59f87c0e517075fa1fbd41c18f99e))
+
 ## [0.63.0](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-connect-v0.62.0...instrumentation-connect-v0.63.0) (2026-07-03)
 
 
